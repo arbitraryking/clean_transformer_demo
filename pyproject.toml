@@ -1,0 +1,20 @@
+[project]
+name = "clean-transformer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "easy-transformer",
+    "einops>=0.8.2",
+    "fancy-einsum>=0.0.3",
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "plotly>=6.5.2",
+    "pysvelte",
+    "transformers==4.42",
+]
+
+[tool.uv.sources]
+easy-transformer = { git = "https://github.com/neelnanda-io/Easy-Transformer.git", rev = "clean-transformer-demo" }
+pysvelte = { git = "https://github.com/neelnanda-io/PySvelte.git" }
